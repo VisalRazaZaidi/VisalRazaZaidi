@@ -1,53 +1,80 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2563EB,100:7C3AED&section=header" alt="Header" />
+<div align="left">
 
-  # Hi, I'm Syed Visal Raza Zaidi 👋
+# Hi, I'm Syed Visal Raza Zaidi 👋
 
-  **Full-stack developer building secure web platforms and AI-powered products.**
+### Full-stack developer · Building useful software with AI
 
-  React · Next.js · Node.js · TypeScript · PostgreSQL · GenAI
+I build web apps, desktop tools, and browser extensions. Some start with a problem at work; others start with something that annoys me enough to fix it.
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-vrzaidi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vrzaidi/)
-  [![Email](https://img.shields.io/badge/Email-visalraza%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:visalraza@gmail.com)
-  [![GitHub](https://img.shields.io/badge/GitHub-VisalRazaZaidi-181717?style=flat-square&logo=github)](https://github.com/VisalRazaZaidi)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-visalraza-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/visalraza/)
-  ![Profile views](https://komarev.com/ghpvc/?username=VisalRazaZaidi&label=Profile+views&color=2563EB&style=flat-square)
-</div>
+Recently, that meant organizing **1,200+ bookmarks** and making my Android phone's storage easier to explore from Windows.
 
-I build end-to-end web products: accessible interfaces, secure APIs, data models, role-based workflows, and practical AI features. My recent work spans assessment platforms, job-search tooling, real-time communication, and career intelligence for the Pakistani tech market.
+[LinkedIn](https://www.linkedin.com/in/vrzaidi/) · [Email](mailto:visalraza@gmail.com) · [LeetCode](https://leetcode.com/visalraza/) · [All repositories](https://github.com/VisalRazaZaidi?tab=repositories)
 
-## Start Here
+---
 
-### 🎯 [AI Job Tracker](https://ai-job-tracker-jegm.vercel.app/)
+## 🛠 Recent builds
 
-A personal job CRM that brings applications, recruiters, resumes, and role-specific AI analysis into one workspace.
+### 🥭 MangoMobile
+**Android storage, with a desktop view.**
 
-- Tracks applications through a searchable pipeline with immutable submission snapshots
-- Analyzes job descriptions, scores resume fit, identifies skill gaps, and generates tailored resume versions
-- Includes recruiter follow-ups, PDF import/export, insights, and user-scoped data security
-- **Stack:** Next.js, React, TypeScript, PostgreSQL, Prisma, Clerk, Google Gemini, TanStack Query, Zod, Vitest
-- **[Live app](https://ai-job-tracker-jegm.vercel.app/)** · **[Source code](https://github.com/VisalRazaZaidi/Ai-Job-Tracker)**
+A Windows app inspired by MangoDisk that scans Android shared storage over USB using ADB. Explore an interactive storage map, find large files and duplicates, and preview files before cleaning up. Includes a review-and-confirm workflow and an on-device recycle bin.
 
-### 💰 [Worth PK](https://worth-pk.vercel.app/)
+`Electron` `Vue 3` `TypeScript` `ADB`
 
-An AI-assisted resume analyzer that helps early-career developers understand their position in Pakistan's technology market.
+[Website & downloads](https://visalrazazaidi.github.io/MangoMobile/) · [Source](https://github.com/VisalRazaZaidi/MangoMobile)
 
-- Extracts skills and experience from uploaded PDF resumes
-- Estimates role-based salaries across Karachi, Lahore, and Islamabad
-- Compares candidate skills with leading Pakistani technology companies and suggests practical next steps
-- **Stack:** Next.js, React, Tailwind CSS, PDF.js, Gemini/OpenAI APIs
-- **[Live app](https://worth-pk.vercel.app/)** · **[Source code](https://github.com/VisalRazaZaidi/Worth-PK)**
+### 🔖 Bookmark Hub
+**A better home for a growing bookmark collection.**
 
-### 💬 [Chatty](https://chatty-30iz.onrender.com/)
+A browser extension with folder-based browsing, ranked search, duplicate cleanup with undo, and local exports for sharing. Built for my own collection of 1,200+ saved websites, with keyboard navigation and light/dark themes.
 
-A full-stack real-time messaging application with secure authentication and live presence.
+`JavaScript` `HTML/CSS` `WebExtensions`
 
-- Supports instant messaging, online-user status, image uploads, profiles, and UI themes
-- Uses JWT authentication, protected routes, and client/server error handling
-- **Stack:** React, Node.js, Express, MongoDB, Socket.IO, Zustand, Cloudinary, Tailwind CSS, DaisyUI
-- **[Live app](https://chatty-30iz.onrender.com/)** · **[Source code](https://github.com/VisalRazaZaidi/Chatty)**
+[Website & downloads](https://visalrazazaidi.github.io/bookmark-hub/) · [Source](https://github.com/VisalRazaZaidi/bookmark-hub)
 
-## Experience
+### 🎯 AI Job Tracker
+**One workspace for the job search.**
+
+A personal job CRM for applications, recruiters, resumes, and follow-ups. Includes job-description analysis, resume-fit scoring, skill-gap insights, and tailored resume versions.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Clerk` `Gemini`
+
+[Live app](https://ai-job-tracker-jegm.vercel.app/) · [Source](https://github.com/VisalRazaZaidi/Ai-Job-Tracker)
+
+## 🌐 More projects
+
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **Worth PK** | AI-assisted resume analysis, skill insights, and salary estimates for Pakistan's tech market. | [App](https://worth-pk.vercel.app/) · [Code](https://github.com/VisalRazaZaidi/Worth-PK) |
+| **Chatty** | Real-time messaging with online presence, image sharing, and authenticated profiles. | [App](https://chatty-30iz.onrender.com/) · [Code](https://github.com/VisalRazaZaidi/Chatty) |
+| **Chilli Blog** | A full-stack blogging application. | [Code](https://github.com/VisalRazaZaidi/Chilli-Blog) |
+| **Full-stack Crypto Marketplace** | A full-stack marketplace project exploring cryptocurrency products. | [Code](https://github.com/VisalRazaZaidi/Fullstack-Crypto-Marketplace) |
+| **CineInsight** | A movie companion for exploring movie information, reviews, and ratings. | [Code](https://github.com/VisalRazaZaidi/CineInsight) |
+| **Portfolio** | My personal portfolio website. | [Code](https://github.com/VisalRazaZaidi/visalraza-portfolio) |
+
+## ⚙️ What I work with
+
+| Area | Tools |
+| :--- | :--- |
+| **Interfaces** | TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Material UI |
+| **Backend & data** | Node.js, Express, PostgreSQL, Prisma, MongoDB, Firebase |
+| **Desktop & browser** | Electron, ADB, WebExtensions |
+| **AI & delivery** | Gemini, OpenAI APIs, Vitest, Git, GitHub Actions, Vercel |
+
+## 💼 Experience
+
+**Full-stack Developer · [Zerovertical Labs](https://zeroverticalabs.com/)**<br />
+Feb 2026 – Aug 2026 · Karachi, Pakistan
+
+Built assessment and advisory workflows, role-based APIs, configurable scoring, and interactive dashboards using React, Express, Prisma, PostgreSQL, and Clerk.
+
+**Web Development Intern · Mentoga**<br />
+May 2025 – Jul 2025 · Remote
+
+Built responsive web applications, integrated REST APIs, and worked with component-based interfaces and Git feature branches.
+
+<details>
+<summary><strong>More about my experience</strong></summary>
 
 ### Full-stack Developer · [Zerovertical Labs](https://zeroverticalabs.com/)
 
@@ -69,6 +96,12 @@ A full-stack real-time messaging application with secure authentication and live
 - Integrated REST APIs for asynchronous data handling and dynamic interface updates.
 - Maintained modular codebases using Git and feature-branch workflows.
 
+
+</details>
+
+<details>
+<summary><strong>Internship projects</strong></summary>
+
 ## Internship Projects
 
 | Project | What I built | Demo |
@@ -81,47 +114,15 @@ A full-stack real-time messaging application with secure authentication and live
 
 **[View the internship project collection](https://github.com/VisalRazaZaidi/Mentoga-Internship-Projects)**
 
-<details>
-<summary><strong>More projects and learning work</strong></summary>
-
-<br />
-
-- **[Full-stack Crypto Marketplace](https://github.com/VisalRazaZaidi/Fullstack-Crypto-Marketplace)** — full-stack marketplace project for exploring cryptocurrency products.
-- **[Chilli Blog](https://github.com/VisalRazaZaidi/Chilli-Blog)** — full-stack blogging application.
-- **[React Projects](https://github.com/VisalRazaZaidi/react-projects)** — focused React applications built while sharpening component and state-management skills.
-- **[100 Days of JavaScript](https://github.com/VisalRazaZaidi/100-Days-of-JavaScript-Coding)** — daily JavaScript practice and experiments.
-- **[Frontend Projects](https://github.com/VisalRazaZaidi/roadmap.sh_FrontEnd_Projects)** — interface projects based on the roadmap.sh curriculum.
-- **[Portfolio](https://github.com/VisalRazaZaidi/visalraza-portfolio)** — personal portfolio source code.
 
 </details>
 
-## Technology
+<details>
+<summary><strong>Learning & certifications</strong></summary>
 
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
-
-**Backend & data**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-
-**AI, testing & workflow**
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+- [React Projects](https://github.com/VisalRazaZaidi/react-projects) — component and state-management practice.
+- [100 Days of JavaScript](https://github.com/VisalRazaZaidi/100-Days-of-JavaScript-Coding) — JavaScript exercises and experiments.
+- [Frontend Projects](https://github.com/VisalRazaZaidi/roadmap.sh_FrontEnd_Projects) — projects from the roadmap.sh curriculum.
 
 ## Selected Certifications
 
@@ -130,21 +131,15 @@ A full-stack real-time messaging application with secure authentication and live
 - **AI Workshop** — Google Developer Groups on Campus, University of Karachi, 2025
 - **The Bits and Bytes of Computer Networking** — Google/Coursera, 2023
 
-## GitHub Snapshot
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VisalRazaZaidi&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Visal's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VisalRazaZaidi&layout=compact&hide_border=true&theme=tokyonight" alt="Visal's most used languages" />
-</div>
+</details>
 
-## Let's Connect
+---
 
-I'm interested in full-stack engineering, AI-enabled products, and teams that care about useful software, clean interfaces, and dependable systems.
+### Let's build something useful.
 
-- **LinkedIn:** [linkedin.com/in/vrzaidi](https://www.linkedin.com/in/vrzaidi/)
-- **Email:** [visalraza@gmail.com](mailto:visalraza@gmail.com)
-- **GitHub:** [github.com/VisalRazaZaidi](https://github.com/VisalRazaZaidi)
+Interested in full-stack engineering, practical AI products, and open-source collaboration. Tried one of my tools? Bug reports, feedback, and contributions are welcome.
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:7C3AED,100:2563EB&section=footer" alt="Footer" />
+**[Connect on LinkedIn](https://www.linkedin.com/in/vrzaidi/)** · **[Send an email](mailto:visalraza@gmail.com)**
+
 </div>
